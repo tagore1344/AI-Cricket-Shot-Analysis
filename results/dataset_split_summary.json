@@ -1,0 +1,130 @@
+{
+  "random_seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "leakage_check_passed": true,
+  "skipped_unreadable_count": 0,
+  "skipped_unreadable_files": [],
+  "all_classes": [
+    "cover_drive",
+    "defensive_shot",
+    "flick_shot",
+    "hook_shot",
+    "late_cut",
+    "lofted_drive",
+    "pull_shot",
+    "square_cut",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "five_class_subset": [
+    "cover_drive",
+    "defensive_shot",
+    "pull_shot",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "totals": {
+    "all_10_classes": {
+      "total": 1740,
+      "train": 1214,
+      "val": 259,
+      "test": 267
+    },
+    "initial_5_classes": {
+      "total": 873,
+      "train": 609,
+      "val": 130,
+      "test": 134
+    }
+  },
+  "video_stats": {
+    "avg_duration_sec": 2.54,
+    "min_duration_sec": 1.0,
+    "max_duration_sec": 7.72,
+    "avg_frames": 64.11,
+    "min_frames": 25,
+    "max_frames": 229,
+    "avg_fps": 25.14,
+    "top_resolutions": {
+      "1280x720": 1729,
+      "640x480": 10,
+      "720x480": 1
+    }
+  },
+  "per_class_counts": {
+    "cover_drive": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.2
+    },
+    "defensive_shot": {
+      "total": 173,
+      "train": 121,
+      "val": 26,
+      "test": 26,
+      "avg_duration_sec": 3.01
+    },
+    "flick_shot": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.1
+    },
+    "hook_shot": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.09
+    },
+    "late_cut": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.21
+    },
+    "lofted_drive": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 4.18
+    },
+    "pull_shot": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.02
+    },
+    "square_cut": {
+      "total": 167,
+      "train": 117,
+      "val": 25,
+      "test": 25,
+      "avg_duration_sec": 2.28
+    },
+    "straight_drive": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.96
+    },
+    "sweep_shot": {
+      "total": 175,
+      "train": 122,
+      "val": 26,
+      "test": 27,
+      "avg_duration_sec": 2.38
+    }
+  }
+}

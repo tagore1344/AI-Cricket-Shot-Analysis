@@ -1,0 +1,219 @@
+{
+  "tag": "10class",
+  "num_classes": 10,
+  "classes": [
+    "cover_drive",
+    "defensive_shot",
+    "flick_shot",
+    "hook_shot",
+    "late_cut",
+    "lofted_drive",
+    "pull_shot",
+    "square_cut",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "test_samples": 267,
+  "test_loss": 0.8777,
+  "test_accuracy": 0.8015,
+  "top2_accuracy": 0.8951,
+  "macro_precision": 0.8177,
+  "macro_recall": 0.801,
+  "macro_f1": 0.8035,
+  "weighted_precision": 0.8182,
+  "weighted_recall": 0.8015,
+  "weighted_f1": 0.8039,
+  "avg_confidence_correct": 0.903,
+  "avg_confidence_incorrect": 0.7064,
+  "per_class": {
+    "cover_drive": {
+      "precision": 0.5897,
+      "recall": 0.8519,
+      "f1_score": 0.697,
+      "support": 27
+    },
+    "defensive_shot": {
+      "precision": 0.9286,
+      "recall": 1.0,
+      "f1_score": 0.963,
+      "support": 26
+    },
+    "flick_shot": {
+      "precision": 0.9091,
+      "recall": 0.7407,
+      "f1_score": 0.8163,
+      "support": 27
+    },
+    "hook_shot": {
+      "precision": 0.75,
+      "recall": 0.6667,
+      "f1_score": 0.7059,
+      "support": 27
+    },
+    "late_cut": {
+      "precision": 0.875,
+      "recall": 0.7778,
+      "f1_score": 0.8235,
+      "support": 27
+    },
+    "lofted_drive": {
+      "precision": 0.9524,
+      "recall": 0.7407,
+      "f1_score": 0.8333,
+      "support": 27
+    },
+    "pull_shot": {
+      "precision": 0.625,
+      "recall": 0.7407,
+      "f1_score": 0.678,
+      "support": 27
+    },
+    "square_cut": {
+      "precision": 0.6957,
+      "recall": 0.64,
+      "f1_score": 0.6667,
+      "support": 25
+    },
+    "straight_drive": {
+      "precision": 0.9286,
+      "recall": 0.963,
+      "f1_score": 0.9455,
+      "support": 27
+    },
+    "sweep_shot": {
+      "precision": 0.9231,
+      "recall": 0.8889,
+      "f1_score": 0.9057,
+      "support": 27
+    }
+  },
+  "confusion_matrix": [
+    [
+      23,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      20,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      18,
+      1,
+      0,
+      6,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      21,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      0,
+      20,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      2,
+      0,
+      0,
+      20,
+      1,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      16,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      26,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      24
+    ]
+  ],
+  "end_to_end_smoke_test": {
+    "status": "passed",
+    "video": "cover_drive_0008.avi",
+    "true_label": "cover_drive",
+    "predicted_label": "cover_drive",
+    "confidence": 0.9299
+  }
+}

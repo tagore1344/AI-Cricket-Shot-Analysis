@@ -1,0 +1,46 @@
+{
+  "num_classes": 10,
+  "classes": [
+    "cover_drive",
+    "defensive_shot",
+    "flick_shot",
+    "hook_shot",
+    "late_cut",
+    "lofted_drive",
+    "pull_shot",
+    "square_cut",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "class_to_index": {
+    "cover_drive": 0,
+    "defensive_shot": 1,
+    "flick_shot": 2,
+    "hook_shot": 3,
+    "late_cut": 4,
+    "lofted_drive": 5,
+    "pull_shot": 6,
+    "square_cut": 7,
+    "straight_drive": 8,
+    "sweep_shot": 9
+  },
+  "index_to_class": {
+    "0": "cover_drive",
+    "1": "defensive_shot",
+    "2": "flick_shot",
+    "3": "hook_shot",
+    "4": "late_cut",
+    "5": "lofted_drive",
+    "6": "pull_shot",
+    "7": "square_cut",
+    "8": "straight_drive",
+    "9": "sweep_shot"
+  },
+  "sequence_length": 16,
+  "image_size": [
+    224,
+    224
+  ],
+  "feature_dim": 1280,
+  "backbone": "MobileNetV2 (imagenet, include_top=False, pooling=avg)"
+}

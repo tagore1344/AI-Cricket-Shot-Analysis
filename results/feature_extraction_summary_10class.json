@@ -1,0 +1,102 @@
+{
+  "num_classes": 10,
+  "classes": [
+    "cover_drive",
+    "defensive_shot",
+    "flick_shot",
+    "hook_shot",
+    "late_cut",
+    "lofted_drive",
+    "pull_shot",
+    "square_cut",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "output_dir": "C:\\Users\\tagor\\Documents\\AI_Cricket_Shot_Analysis\\dataset\\features_10class",
+  "feature_extractor_path": "C:\\Users\\tagor\\Documents\\AI_Cricket_Shot_Analysis\\models\\feature_extractor.keras",
+  "elapsed_sec": 551.8,
+  "splits": {
+    "train": {
+      "X_shape": [
+        1214,
+        16,
+        1280
+      ],
+      "y_shape": [
+        1214
+      ],
+      "dtype": "float32",
+      "mean": 0.4656,
+      "std": 0.6577,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 122,
+        "defensive_shot": 121,
+        "flick_shot": 122,
+        "hook_shot": 122,
+        "late_cut": 122,
+        "lofted_drive": 122,
+        "pull_shot": 122,
+        "square_cut": 117,
+        "straight_drive": 122,
+        "sweep_shot": 122
+      },
+      "failed_count": 0
+    },
+    "val": {
+      "X_shape": [
+        259,
+        16,
+        1280
+      ],
+      "y_shape": [
+        259
+      ],
+      "dtype": "float32",
+      "mean": 0.4676,
+      "std": 0.6579,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 26,
+        "defensive_shot": 26,
+        "flick_shot": 26,
+        "hook_shot": 26,
+        "late_cut": 26,
+        "lofted_drive": 26,
+        "pull_shot": 26,
+        "square_cut": 25,
+        "straight_drive": 26,
+        "sweep_shot": 26
+      },
+      "failed_count": 0
+    },
+    "test": {
+      "X_shape": [
+        267,
+        16,
+        1280
+      ],
+      "y_shape": [
+        267
+      ],
+      "dtype": "float32",
+      "mean": 0.4669,
+      "std": 0.6568,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 27,
+        "defensive_shot": 26,
+        "flick_shot": 27,
+        "hook_shot": 27,
+        "late_cut": 27,
+        "lofted_drive": 27,
+        "pull_shot": 27,
+        "square_cut": 25,
+        "straight_drive": 27,
+        "sweep_shot": 27
+      },
+      "failed_count": 0
+    }
+  },
+  "failed_videos": []
+}

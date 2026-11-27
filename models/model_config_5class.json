@@ -1,0 +1,32 @@
+{
+  "architecture": "MobileNetV2-CNN + Stacked-GRU",
+  "num_classes": 5,
+  "sequence_length": 16,
+  "feature_dim": 1280,
+  "gru_units_1": 128,
+  "gru_units_2": 64,
+  "dense_units": 64,
+  "input_dropout": 0.3,
+  "gru_dropout": 0.3,
+  "dense_dropout": 0.4,
+  "l2_regularization": 0.0001,
+  "learning_rate": 0.001,
+  "optimizer": "adam",
+  "loss": "sparse_categorical_crossentropy",
+  "batch_size": 16,
+  "max_epochs": 60,
+  "seed": 42,
+  "classes": [
+    "cover_drive",
+    "defensive_shot",
+    "pull_shot",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "feature_dir": "dataset\\features_5class",
+  "epochs_ran": 24,
+  "best_epoch": 12,
+  "best_val_loss": 0.385,
+  "best_val_accuracy": 0.9154,
+  "training_time_sec": 15.39
+}

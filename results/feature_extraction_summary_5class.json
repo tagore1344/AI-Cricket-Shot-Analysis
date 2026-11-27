@@ -1,0 +1,82 @@
+{
+  "num_classes": 5,
+  "classes": [
+    "cover_drive",
+    "defensive_shot",
+    "pull_shot",
+    "straight_drive",
+    "sweep_shot"
+  ],
+  "output_dir": "C:\\Users\\tagor\\Documents\\AI_Cricket_Shot_Analysis\\dataset\\features_5class",
+  "feature_extractor_path": "C:\\Users\\tagor\\Documents\\AI_Cricket_Shot_Analysis\\models\\feature_extractor.keras",
+  "elapsed_sec": 270.5,
+  "splits": {
+    "train": {
+      "X_shape": [
+        609,
+        16,
+        1280
+      ],
+      "y_shape": [
+        609
+      ],
+      "dtype": "float32",
+      "mean": 0.4709,
+      "std": 0.6591,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 122,
+        "defensive_shot": 121,
+        "pull_shot": 122,
+        "straight_drive": 122,
+        "sweep_shot": 122
+      },
+      "failed_count": 0
+    },
+    "val": {
+      "X_shape": [
+        130,
+        16,
+        1280
+      ],
+      "y_shape": [
+        130
+      ],
+      "dtype": "float32",
+      "mean": 0.4716,
+      "std": 0.6584,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 26,
+        "defensive_shot": 26,
+        "pull_shot": 26,
+        "straight_drive": 26,
+        "sweep_shot": 26
+      },
+      "failed_count": 0
+    },
+    "test": {
+      "X_shape": [
+        134,
+        16,
+        1280
+      ],
+      "y_shape": [
+        134
+      ],
+      "dtype": "float32",
+      "mean": 0.4741,
+      "std": 0.6584,
+      "augmented_flip": false,
+      "class_counts": {
+        "cover_drive": 27,
+        "defensive_shot": 26,
+        "pull_shot": 27,
+        "straight_drive": 27,
+        "sweep_shot": 27
+      },
+      "failed_count": 0
+    }
+  },
+  "failed_videos": []
+}

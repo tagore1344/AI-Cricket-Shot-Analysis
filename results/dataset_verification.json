@@ -1,0 +1,83 @@
+{
+  "raw_directory": "C:\\Users\\tagor\\Documents\\AI_Cricket_Shot_Analysis\\dataset\\raw",
+  "num_classes": 10,
+  "total_valid_videos": 1740,
+  "corrupted_count": 1,
+  "duplicate_count": 0,
+  "classes": {
+    "cover_drive": {
+      "total_files": 176,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.2,
+      "min_frames": 27,
+      "max_frames": 91
+    },
+    "defensive_shot": {
+      "total_files": 173,
+      "valid_videos": 173,
+      "avg_duration_sec": 3.01,
+      "min_frames": 35,
+      "max_frames": 127
+    },
+    "flick_shot": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.1,
+      "min_frames": 29,
+      "max_frames": 177
+    },
+    "hook_shot": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.09,
+      "min_frames": 30,
+      "max_frames": 123
+    },
+    "late_cut": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.21,
+      "min_frames": 25,
+      "max_frames": 107
+    },
+    "lofted_drive": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 4.18,
+      "min_frames": 34,
+      "max_frames": 229
+    },
+    "pull_shot": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.02,
+      "min_frames": 27,
+      "max_frames": 126
+    },
+    "square_cut": {
+      "total_files": 167,
+      "valid_videos": 167,
+      "avg_duration_sec": 2.28,
+      "min_frames": 33,
+      "max_frames": 177
+    },
+    "straight_drive": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.96,
+      "min_frames": 45,
+      "max_frames": 120
+    },
+    "sweep_shot": {
+      "total_files": 175,
+      "valid_videos": 175,
+      "avg_duration_sec": 2.38,
+      "min_frames": 32,
+      "max_frames": 120
+    }
+  },
+  "corrupted_files": [
+    "dataset\\raw\\cover_drive\\cover_drive_0001.avi (Cannot open video)"
+  ],
+  "duplicate_files": []
+}

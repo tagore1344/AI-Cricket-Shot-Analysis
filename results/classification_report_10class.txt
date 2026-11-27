@@ -1,0 +1,16 @@
+                precision    recall  f1-score   support
+
+   cover_drive     0.5897    0.8519    0.6970        27
+defensive_shot     0.9286    1.0000    0.9630        26
+    flick_shot     0.9091    0.7407    0.8163        27
+     hook_shot     0.7500    0.6667    0.7059        27
+      late_cut     0.8750    0.7778    0.8235        27
+  lofted_drive     0.9524    0.7407    0.8333        27
+     pull_shot     0.6250    0.7407    0.6780        27
+    square_cut     0.6957    0.6400    0.6667        25
+straight_drive     0.9286    0.9630    0.9455        27
+    sweep_shot     0.9231    0.8889    0.9057        27
+
+      accuracy                         0.8015       267
+     macro avg     0.8177    0.8010    0.8035       267
+  weighted avg     0.8182    0.8015    0.8039       267
